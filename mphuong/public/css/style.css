@@ -1,0 +1,12 @@
+/* Custom styles for Shop HUTECH */
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+}
+
+.table th {
+    font-weight: 600;
+}
